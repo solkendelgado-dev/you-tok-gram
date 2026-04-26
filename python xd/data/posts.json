@@ -1,0 +1,40 @@
+[
+  {
+    "id": "65f5bab026bd48f3949f9fc4c3ed1b62",
+    "url": "/static/uploads/feefcfd570834d66bd839ada6cabfe05.mp4",
+    "type": "video",
+    "user": "OWNER",
+    "caption": "VIDEO TEST",
+    "likes": [
+      "OWNER"
+    ],
+    "comments": [
+      {
+        "id": "7f74bda4aeb248b59d4b47afd14fb110",
+        "u": "OWNER",
+        "t": "TEST WIN",
+        "created": "2026-04-26T04:43:25.526209"
+      }
+    ],
+    "created": "2026-04-26T04:42:07.402878"
+  },
+  {
+    "id": "93b8161157db42a2901376b535b637d2",
+    "url": "/static/uploads/bb87b9780df4473a91385f8cc20c544a.png",
+    "type": "photo",
+    "user": "OWNER",
+    "caption": "TEST PHOTO",
+    "likes": [
+      "OWNER"
+    ],
+    "comments": [
+      {
+        "id": "47388485641f403591be77f7ae536ed8",
+        "u": "OWNER",
+        "t": "TEST WIN",
+        "created": "2026-04-26T05:39:53.136216"
+      }
+    ],
+    "created": "2026-04-26T05:39:42.780432"
+  }
+]
